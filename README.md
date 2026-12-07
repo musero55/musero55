@@ -110,16 +110,6 @@ Idempotent Python ETL loading a PostgreSQL **star schema** on Docker Compose, wi
 
 ---
 
-### 💼 Experience
-
-| Period | Role | Company | Focus |
-|---|---|---|---|
-| 2024 – 2026 | Hardware Engineer | **Converta** | Sensor data analysis in Python: cleaning, EDA, anomaly detection, monitoring dashboards |
-| 2021 – 2023 | Hardware Engineer | **Tierra Audio** | Metric-driven go/no-go product decisions, customer feedback analysis, cross-functional work |
-| 2019 – 2021 | Electronic Engineer | **Altran** (now Capgemini Engineering) | Data acquisition for **Hyperloop**, failure-pattern analysis, Scrum & Kanban |
-
----
-
 <div align="center">
 
 **💬 Looking for a Data Scientist who understands both the data and the business? [Let's talk.](https://www.linkedin.com/in/vpr94)**
