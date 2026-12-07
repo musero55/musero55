@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Víctor%20Pastor%20Rebollo&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Junior%20Data%20Scientist%20·%20Madrid&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Víctor%20Pastor&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Junior%20Data%20Scientist%20·%20Madrid&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=Telecom+Engineer+%E2%86%92+Data+Scientist;Python+%C2%B7+SQL+%C2%B7+Machine+Learning;Recommender+systems+on+31.8M+transactions;From+sensor+data+to+business+decisions" alt="Typing SVG" /></a>
 
