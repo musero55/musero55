@@ -135,9 +135,6 @@ Customer churn modelling project.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=musero55&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=musero55&layout=compact&theme=tokyonight&hide_border=true"/>
-
 **💬 Looking for a Data Scientist who understands both the data and the business? [Let's talk.](https://www.linkedin.com/in/vpr94)**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
