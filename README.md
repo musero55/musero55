@@ -126,11 +126,6 @@ Customer churn modelling project.
 | 2021 – 2023 | Hardware Engineer | **Tierra Audio** | Metric-driven go/no-go product decisions, customer feedback analysis, cross-functional work |
 | 2019 – 2021 | Electronic Engineer | **Altran** (now Capgemini Engineering) | Data acquisition for **Hyperloop**, failure-pattern analysis, Scrum & Kanban |
 
-### 🎓 Education
-
-- **Master's in Data Science & AI** — Nuclio Digital School, Madrid · 2026
-- **BSc Telecommunications Engineering (Sound & Image)** — Universidad Politécnica de Madrid (ETSIST) · 2019
-
 ---
 
 <div align="center">
