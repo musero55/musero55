@@ -61,20 +61,12 @@ Master's thesis on **10+ GB** of official PISA microdata.
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 #### 🎵 [Melodix Analytics — Star Schema DWH](https://github.com/musero55/melodix-analytics)
 `Python` `PostgreSQL` `Docker Compose` `ETL`
 
 Idempotent Python ETL loading a PostgreSQL **star schema** on Docker Compose, with reconciliation tests.
-
-</td>
-<td width="50%" valign="top">
-
-#### 📉 [Churn Prediction](https://github.com/musero55/churn-prediction)
-`Python` `Scikit-learn` `Classification`
-
-Customer churn modelling project.
 
 </td>
 </tr>
