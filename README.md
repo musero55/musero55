@@ -23,7 +23,7 @@ Working side by side with product, marketing and client teams taught me how busi
 - 🎓 Master's thesis on **10+ GB of PISA microdata**: weighted regressions, XGBoost + SHAP and an LLM agent
 - 📡 Background in **sensor data, data acquisition and testing** (Hyperloop, audio hardware, elevation systems)
 - 🌱 Learning: Learning to Rank, A/B testing, time series forecasting, PyTorch
-- 📍 Madrid, Spain · 🇪🇸 Native · 🇬🇧 B2 (professional working proficiency)
+- 📍 Madrid, Spain 
 
 ---
 
